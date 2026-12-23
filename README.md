@@ -1,5 +1,12 @@
 # Affiliate Video Brief — Agent Skill
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Agent Skill](https://img.shields.io/badge/Agent%20Skill-SKILL.md-blueviolet)](SKILL.md)
+[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)](scripts/make_brief.py)
+[![Tests](https://img.shields.io/badge/Tests-passing-brightgreen.svg)](tests/test_make_brief.py)
+[![GitHub stars](https://img.shields.io/github/stars/dante29964438/agent-skill-affiliate-video-brief?style=social)](https://github.com/dante29964438/agent-skill-affiliate-video-brief/stargazers)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/dante29964438/agent-skill-affiliate-video-brief/pulls)
+
 An agent skill for turning a product into a continuity-aware, short-form
 affiliate video brief: scene-by-scene prompts, spoken lines, camera direction,
 and a final quality checklist.

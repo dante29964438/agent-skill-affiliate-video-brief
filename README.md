@@ -23,15 +23,27 @@ and product must stay consistent from the first frame to the last.
 - Avoid accidental captions, watermarks, logos, and unreadable on-screen text
 - Check the finished video for continuity, lip-sync, audio, and product accuracy
 
+## How to use this skill
+
+New here? Read the **[detailed usage guide](docs/USAGE.md)**. It walks through
+installing the skill in an agent, asking for a brief with a copy-paste example
+request, generating scenes one by one from the previous scene's last frame,
+using the brief-generator script with every input field explained, and
+troubleshooting presenter drift, morphing logos, missing music, and unwanted
+captions.
+
 ## Repository layout
 
 ```text
 .
 ├── SKILL.md                  # Instructions an agent loads to use the skill
+├── docs/
+│   └── USAGE.md              # Detailed step-by-step usage guide
 ├── scripts/
 │   └── make_brief.py         # Dependency-free brief generator
 ├── examples/
-│   └── example-input.json    # Sample product input
+│   ├── example-input.json    # Sample product input
+│   └── example-brief.md      # Brief generated from the sample input
 ├── tests/
 │   └── test_make_brief.py    # Unit tests for the generator
 └── LICENSE
